@@ -4,6 +4,7 @@ Interaction-related API endpoints.
 Handles batch ingestion of user interactions (retweets, replies, quotes, likes)
 captured by the Chrome extension's content script.
 """
+import logging
 from datetime import datetime
 from typing import Any
 
@@ -12,6 +13,8 @@ from pydantic import BaseModel
 
 from src.config import settings
 from src.db.neo4j import neo4j_driver
+
+logger = logging.getLogger("trollhunter.interactions")
 
 router = APIRouter()
 
@@ -118,7 +121,7 @@ async def batch_interactions(request: BatchInteractionsRequest) -> BatchInteract
                 updated_interacts_with += 1
 
         except Exception as e:
-            print(f"Error processing interaction: {e}")
+            logger.error(f"Error processing interaction: {e}")
             errors += 1
 
     return BatchInteractionsResponse(
@@ -148,23 +151,27 @@ async def _process_single_interaction(
     # 3. MERGEs the aggregate INTERACTS_WITH relationship
     # 4. Increments counters on INTERACTS_WITH
     query = f"""
-    // Ensure actor user exists
-    MERGE (actor:User {{username: $actor_username}})
+    // Ensure actor user exists (MERGE on twitter_id which has unique constraint)
+    MERGE (actor:User {{twitter_id: $actor_username}})
     ON CREATE SET
-        actor.twitter_id = $actor_username,
+        actor.username = $actor_username,
         actor.first_seen_at = datetime($now),
         actor.troll_score = 0.0,
         actor.classification_status = 'unknown'
-    SET actor.last_seen_at = datetime($now)
+    SET
+        actor.username = $actor_username,
+        actor.last_seen_at = datetime($now)
 
-    // Ensure target user exists
-    MERGE (target:User {{username: $target_username}})
+    // Ensure target user exists (MERGE on twitter_id which has unique constraint)
+    MERGE (target:User {{twitter_id: $target_username}})
     ON CREATE SET
-        target.twitter_id = $target_username,
+        target.username = $target_username,
         target.first_seen_at = datetime($now),
         target.troll_score = 0.0,
         target.classification_status = 'unknown'
-    SET target.last_seen_at = datetime($now)
+    SET
+        target.username = $target_username,
+        target.last_seen_at = datetime($now)
 
     // Create specific interaction relationship (idempotent by tweet_id)
     MERGE (actor)-[specific:{relationship} {{tweet_id: $target_tweet_id}}]->(target)

@@ -56,13 +56,19 @@ async def flag_tweet(request: FlagTweetRequest) -> FlagTweetResponse:
     stats = request.stats or TweetStats()
     classification = request.classification or FlagClassification()
 
+    # Use twitter_id for MERGE (matches unique constraint)
+    # Fall back to username if author_id not provided
+    twitter_id = request.author_id or request.author_username
+
     query = """
-    // Create or get user
-    MERGE (u:User {username: $author_username})
+    // Create or get user by twitter_id (unique constraint)
+    MERGE (u:User {twitter_id: $twitter_id})
     ON CREATE SET
-        u.twitter_id = coalesce($author_id, $author_username),
+        u.username = $author_username,
         u.first_seen_at = datetime($now)
-    SET u.last_seen_at = datetime($now)
+    SET
+        u.username = $author_username,
+        u.last_seen_at = datetime($now)
 
     // Create tweet
     MERGE (t:Tweet {tweet_id: $tweet_id})
@@ -86,8 +92,8 @@ async def flag_tweet(request: FlagTweetRequest) -> FlagTweetResponse:
 
     params = {
         "tweet_id": request.tweet_id,
+        "twitter_id": twitter_id,
         "author_username": request.author_username,
-        "author_id": request.author_id,
         "content": request.content,
         "created_at": request.created_at or now,
         "now": now,
