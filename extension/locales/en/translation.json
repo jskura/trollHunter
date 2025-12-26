@@ -1,0 +1,65 @@
+{
+  "status": {
+    "connected": "Backend connected",
+    "disconnected": "Backend not connected",
+    "startBackend": "Start the backend with: docker-compose up",
+    "pendingSync": "Requests waiting to sync"
+  },
+  "stats": {
+    "trackedUsers": "Tracked Users",
+    "confirmedTrolls": "Confirmed Trolls",
+    "avgScore": "Avg. Score",
+    "lastUpdate": "Last Update",
+    "never": "Never"
+  },
+  "tabs": {
+    "dashboard": "Dashboard",
+    "trolls": "Trolls",
+    "add": "Add",
+    "settings": "Settings"
+  },
+  "actions": {
+    "title": "Quick Actions",
+    "import": "Import List",
+    "export": "Export",
+    "recalculate": "Recalculate",
+    "settings": "Settings"
+  },
+  "trolls": {
+    "empty": "No trolls flagged yet. Use the Flag button on Twitter to add.",
+    "title": "Recent Trolls"
+  },
+  "add": {
+    "username": "Twitter Username",
+    "reason": "Reason (optional)",
+    "reasonPlaceholder": "Why is this user a troll?",
+    "submit": "Flag as Troll",
+    "submitting": "Submitting...",
+    "success": "User flagged successfully!",
+    "error": "Failed to flag user. Will retry when online."
+  },
+  "settings": {
+    "showBadges": "Show troll badges",
+    "showFlagButton": "Show Flag button on tweets",
+    "autoSync": "Auto-sync when online",
+    "minScore": "Min score for badge",
+    "clearCache": "Clear local cache"
+  },
+  "footer": {
+    "localOnly": "All data stored locally"
+  },
+  "badge": {
+    "trollScore": "Troll Score",
+    "status": "Status",
+    "source": "Source",
+    "since": "Since",
+    "whitelist": "Whitelist",
+    "details": "Details"
+  },
+  "classification": {
+    "confirmed": "Confirmed Troll",
+    "suspected": "Suspected",
+    "unknown": "Unknown",
+    "whitelisted": "Whitelisted"
+  }
+}

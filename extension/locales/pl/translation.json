@@ -1,0 +1,65 @@
+{
+  "status": {
+    "connected": "Backend polaczony",
+    "disconnected": "Backend niepolaczony",
+    "startBackend": "Uruchom backend: docker-compose up",
+    "pendingSync": "Oczekujace zapytania do synchronizacji"
+  },
+  "stats": {
+    "trackedUsers": "Sledzeni uzytkownicy",
+    "confirmedTrolls": "Potwierdzone trolle",
+    "avgScore": "Sredni wynik",
+    "lastUpdate": "Ostatnia aktualizacja",
+    "never": "Nigdy"
+  },
+  "tabs": {
+    "dashboard": "Pulpit",
+    "trolls": "Trolle",
+    "add": "Dodaj",
+    "settings": "Ustawienia"
+  },
+  "actions": {
+    "title": "Szybkie akcje",
+    "import": "Importuj liste",
+    "export": "Eksportuj",
+    "recalculate": "Przelicz",
+    "settings": "Ustawienia"
+  },
+  "trolls": {
+    "empty": "Brak oznaczonych trolli. Uzyj przycisku Flag na Twitterze.",
+    "title": "Ostatnie trolle"
+  },
+  "add": {
+    "username": "Nazwa uzytkownika Twitter",
+    "reason": "Powod (opcjonalnie)",
+    "reasonPlaceholder": "Dlaczego ten uzytkownik to troll?",
+    "submit": "Oznacz jako trolla",
+    "submitting": "Wysylanie...",
+    "success": "Uzytkownik oznaczony pomyslnie!",
+    "error": "Nie udalo sie oznaczyc. Ponowna proba gdy online."
+  },
+  "settings": {
+    "showBadges": "Pokazuj odznaki trolli",
+    "showFlagButton": "Pokazuj przycisk Flag przy tweetach",
+    "autoSync": "Auto-synchronizacja gdy online",
+    "minScore": "Min. wynik dla odznaki",
+    "clearCache": "Wyczysc lokalny cache"
+  },
+  "footer": {
+    "localOnly": "Wszystkie dane przechowywane lokalnie"
+  },
+  "badge": {
+    "trollScore": "Wynik trolla",
+    "status": "Status",
+    "source": "Zrodlo",
+    "since": "Od",
+    "whitelist": "Biala lista",
+    "details": "Szczegoly"
+  },
+  "classification": {
+    "confirmed": "Potwierdzony troll",
+    "suspected": "Podejrzany",
+    "unknown": "Nieznany",
+    "whitelisted": "Na bialej liscie"
+  }
+}

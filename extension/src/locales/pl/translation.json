@@ -1,0 +1,82 @@
+{
+  "status": {
+    "connected": "Backend polaczony",
+    "disconnected": "Backend niepolaczony",
+    "startBackend": "Uruchom backend: docker-compose up",
+    "pendingSync": "Oczekuje na synchronizacje"
+  },
+  "stats": {
+    "trackedUsers": "Sledzeni uzytkownicy",
+    "confirmedTrolls": "Potwierdzone trolle",
+    "avgScore": "Sredni wynik",
+    "lastUpdate": "Ostatnia aktualizacja",
+    "never": "Nigdy"
+  },
+  "tabs": {
+    "dashboard": "Panel",
+    "trolls": "Trolle",
+    "add": "Dodaj",
+    "settings": "Ustawienia"
+  },
+  "actions": {
+    "title": "Szybkie akcje",
+    "import": "Importuj liste",
+    "export": "Eksportuj",
+    "recalculate": "Przelicz",
+    "settings": "Ustawienia"
+  },
+  "context": {
+    "detecting": "Wykrywanie kontekstu...",
+    "noContext": "Nie wykryto uzytkownika",
+    "hoverHint": "Najedz kursorem na username na X/Twitter",
+    "fromProfile": "Ze strony profilu",
+    "fromHover": "Ostatnio najechany",
+    "status": "Status",
+    "source": "Zrodlo",
+    "notInDatabase": "Brak w bazie",
+    "backendOffline": "Backend offline",
+    "markAsTroll": "Oznacz jako trolla",
+    "marking": "Oznaczanie...",
+    "marked": "Oznaczony jako troll",
+    "alreadyMarked": "Juz oznaczony",
+    "markError": "Blad oznaczania",
+    "refresh": "Odswiez",
+    "retry": "Ponow"
+  },
+  "trolls": {
+    "empty": "Brak sklasyfikowanych trolli"
+  },
+  "add": {
+    "username": "Nazwa uzytkownika",
+    "reason": "Powod",
+    "reasonPlaceholder": "Dlaczego to troll?",
+    "submit": "Oznacz jako trolla",
+    "submitting": "Wysylanie...",
+    "success": "Uzytkownik sklasyfikowany",
+    "error": "Blad klasyfikacji"
+  },
+  "settings": {
+    "showBadges": "Pokazuj znaczniki trolli",
+    "showFlagButton": "Pokazuj przycisk flagowania",
+    "autoSync": "Auto-sync gdy online",
+    "minScore": "Minimalny wynik dla znacznika",
+    "clearCache": "Wyczysc lokalny cache"
+  },
+  "footer": {
+    "localOnly": "Wszystkie dane przechowywane lokalnie"
+  },
+  "badge": {
+    "trollScore": "Wynik trolla",
+    "status": "Status",
+    "source": "Zrodlo",
+    "since": "Od",
+    "whitelist": "Biala lista",
+    "details": "Szczegoly"
+  },
+  "classification": {
+    "confirmed": "Potwierdzony troll",
+    "suspected": "Podejrzany",
+    "unknown": "Nieznany",
+    "whitelisted": "Na bialej liscie"
+  }
+}

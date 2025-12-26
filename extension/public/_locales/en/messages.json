@@ -1,0 +1,10 @@
+{
+  "extName": {
+    "message": "TrollHunter",
+    "description": "Extension name"
+  },
+  "extDescription": {
+    "message": "Detect and track trolls on X/Twitter using graph analysis",
+    "description": "Extension description"
+  }
+}

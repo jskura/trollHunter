@@ -1,0 +1,10 @@
+{
+  "extName": {
+    "message": "TrollHunter",
+    "description": "Nazwa rozszerzenia"
+  },
+  "extDescription": {
+    "message": "Wykrywaj i sledz trolle na X/Twitter za pomoca analizy grafowej",
+    "description": "Opis rozszerzenia"
+  }
+}

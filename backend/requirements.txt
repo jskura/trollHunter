@@ -1,0 +1,31 @@
+# TrollHunter Backend Dependencies
+# Generated from pyproject.toml
+# Install with: pip install -r requirements.txt
+
+# Web Framework
+fastapi>=0.109.0,<0.110.0
+uvicorn[standard]>=0.27.0,<0.28.0
+
+# Database
+neo4j>=5.16.0,<6.0.0
+
+# Data Validation
+pydantic>=2.5.3,<3.0.0
+pydantic-settings>=2.1.0,<3.0.0
+
+# Graph Algorithms
+networkx>=3.2.1,<4.0.0
+
+# HTTP Client
+httpx>=0.26.0,<0.27.0
+
+# Environment
+python-dotenv>=1.0.0,<2.0.0
+
+# Development & Testing
+pytest>=7.4.4
+pytest-asyncio>=0.23.3
+httpx>=0.26.0  # Required for FastAPI TestClient
+black>=23.12.1
+ruff>=0.1.11
+mypy>=1.8.0

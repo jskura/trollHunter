@@ -1,0 +1,82 @@
+{
+  "status": {
+    "connected": "Backend connected",
+    "disconnected": "Backend not connected",
+    "startBackend": "Start the backend with: docker-compose up",
+    "pendingSync": "Pending sync"
+  },
+  "stats": {
+    "trackedUsers": "Tracked Users",
+    "confirmedTrolls": "Confirmed Trolls",
+    "avgScore": "Avg. Score",
+    "lastUpdate": "Last Update",
+    "never": "Never"
+  },
+  "tabs": {
+    "dashboard": "Dashboard",
+    "trolls": "Trolls",
+    "add": "Add",
+    "settings": "Settings"
+  },
+  "actions": {
+    "title": "Quick Actions",
+    "import": "Import List",
+    "export": "Export",
+    "recalculate": "Recalculate",
+    "settings": "Settings"
+  },
+  "context": {
+    "detecting": "Detecting context...",
+    "noContext": "No user detected",
+    "hoverHint": "Hover over a username on X/Twitter",
+    "fromProfile": "From profile page",
+    "fromHover": "Last hovered",
+    "status": "Status",
+    "source": "Source",
+    "notInDatabase": "Not in database",
+    "backendOffline": "Backend offline",
+    "markAsTroll": "Mark as Troll",
+    "marking": "Marking...",
+    "marked": "Marked as Troll",
+    "alreadyMarked": "Already marked",
+    "markError": "Failed to mark",
+    "refresh": "Refresh",
+    "retry": "Retry"
+  },
+  "trolls": {
+    "empty": "No trolls classified yet"
+  },
+  "add": {
+    "username": "Username",
+    "reason": "Reason",
+    "reasonPlaceholder": "Why is this user a troll?",
+    "submit": "Mark as Troll",
+    "submitting": "Submitting...",
+    "success": "User classified successfully",
+    "error": "Failed to classify user"
+  },
+  "settings": {
+    "showBadges": "Show troll badges",
+    "showFlagButton": "Show flag button",
+    "autoSync": "Auto-sync when online",
+    "minScore": "Minimum score for badge",
+    "clearCache": "Clear local cache"
+  },
+  "footer": {
+    "localOnly": "All data stored locally"
+  },
+  "badge": {
+    "trollScore": "Troll Score",
+    "status": "Status",
+    "source": "Source",
+    "since": "Since",
+    "whitelist": "Whitelist",
+    "details": "Details"
+  },
+  "classification": {
+    "confirmed": "Confirmed Troll",
+    "suspected": "Suspected",
+    "unknown": "Unknown",
+    "whitelisted": "Whitelisted"
+  }
+}

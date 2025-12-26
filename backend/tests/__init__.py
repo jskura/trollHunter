@@ -1,0 +1,3 @@
+"""
+TrollHunter Backend Test Suite.
+"""
